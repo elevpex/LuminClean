@@ -1,0 +1,687 @@
+/* ============================================
+   RESPONSIVE DESIGN: Mobile-First Approach
+   ============================================ */
+
+/* ============================================
+   SMALL MOBILE: Portrait phones (320px - 480px)
+   ============================================ */
+
+@media (max-width: 640px) {
+    /* Root & Base */
+    :root {
+        --fs-display-l: 1.75rem;
+        --fs-heading-m: 1.25rem;
+        --fs-heading-s: 1rem;
+        --fs-body-l: 1rem;
+        --fs-body-m: 0.94rem;
+        --fs-body-s: 0.8rem;
+        --space-80: 2.5rem;
+        --space-64: 2rem;
+    }
+
+    .container {
+        padding: 0 var(--space-16);
+    }
+
+    section {
+        padding: var(--space-48) 0;
+    }
+
+    /* Header */
+    .header {
+        padding: var(--space-12) 0;
+    }
+
+    .header .container {
+        gap: var(--space-16);
+    }
+
+    .nav-desktop {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .header-actions {
+        display: none;
+    }
+
+    /* Hero */
+    .hero {
+        padding-top: calc(80px + var(--space-48));
+        padding-bottom: var(--space-48);
+        min-height: auto;
+    }
+
+    .hero-container {
+        display: block;
+        gap: 0;
+    }
+
+    .hero-content {
+        margin-bottom: var(--space-48);
+        max-width: 100%;
+    }
+
+    .hero-title {
+        font-size: var(--fs-heading-m);
+    }
+
+    .hero-subtitle {
+        max-width: 100%;
+        font-size: var(--fs-body-m);
+    }
+
+    .hero-ctas {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-ctas .btn {
+        width: 100%;
+    }
+
+    .hero-card {
+        width: 100%;
+        position: static;
+        transform: none;
+        bottom: auto;
+        left: auto;
+        animation: none;
+        margin-top: var(--space-24);
+        padding: var(--space-16);
+        min-height: auto;
+        overflow: visible;
+        font-size: 0.9rem;
+    }
+
+    .hero-image-frame {
+        padding: var(--space-10) 0;
+    }
+
+    .hero-orbit-ring,
+    .hero-blob,
+    .hero-orbit-badge {
+        display: none;
+    }
+
+    .hero-container,
+    .hero-panel {
+        display: block;
+    }
+
+    .hero-content,
+    .hero-visual {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .hero-visual {
+        align-items: center;
+    }
+
+    .hero-bg-decoration,
+    .hero-bg-decoration-2 {
+        display: none;
+    }
+
+    /* Services */
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-24);
+    }
+
+    .services-header {
+        margin-bottom: var(--space-40);
+    }
+
+    /* Why Us */
+    .why-us-content {
+        flex-direction: column;
+        gap: var(--space-32);
+        align-items: center;
+    }
+
+    .why-us-text {
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .why-us-image {
+        max-width: 300px;
+    }
+
+    .trust-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-16);
+    }
+
+    .trust-bar-items {
+        gap: var(--space-24);
+        flex-direction: column;
+    }
+
+    .trust-bar-item {
+        width: 100%;
+    }
+
+    /* Testimonials */
+    .filter-chip {
+        font-size: var(--fs-body-s);
+        padding: var(--space-6) var(--space-12);
+    }
+
+    .testimonials-carousel {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 0;
+        padding-bottom: var(--space-16);
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .testimonial-card {
+        flex: 0 0 100%;
+        scroll-snap-align: start;
+    }
+
+    .carousel-controls {
+        display: flex;
+    }
+
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+        font-size: var(--fs-body-s);
+    }
+
+    /* CTA Banner */
+    .cta-banner {
+        padding: var(--space-48) 0;
+    }
+
+    .cta-banner-actions {
+        flex-direction: column;
+        width: 100%;
+        gap: var(--space-12);
+    }
+
+    .cta-banner-actions .btn {
+        width: 100%;
+    }
+
+    /* Contact */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: var(--space-40);
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-16);
+    }
+
+    /* Footer */
+    .footer-columns {
+        grid-template-columns: 1fr;
+        gap: var(--space-32);
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .service-areas {
+        flex-direction: column;
+        align-items: center;
+        gap: var(--space-8);
+    }
+
+    /* Mobile CTA Bar */
+    .mobile-cta-bar.active {
+        display: flex;
+        padding-bottom: calc(var(--space-12) + env(safe-area-inset-bottom));
+    }
+
+    main {
+        padding-bottom: 80px;
+    }
+
+    /* Forms */
+    input,
+    select,
+    textarea {
+        font-size: 16px;
+    }
+}
+
+/* ============================================
+   LARGE MOBILE: Larger phones (480px - 768px)
+   ============================================ */
+
+@media (min-width: 641px) and (max-width: 768px) {
+    :root {
+        --fs-display-l: 2rem;
+        --fs-heading-m: 1.35rem;
+        --fs-heading-s: 1.1rem;
+        --fs-body-l: 1.05rem;
+        --fs-body-m: 1rem;
+        --fs-body-s: 0.9rem;
+        --space-80: 3.5rem;
+        --space-64: 3rem;
+    }
+
+    /* Header */
+    .nav-desktop {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .header-actions {
+        display: none;
+    }
+
+    /* Hero */
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: var(--space-40);
+    }
+
+    .hero-image-placeholder {
+        max-width: 100%;
+        max-height: 350px;
+    }
+
+    .floating-card {
+        position: static;
+        margin-top: var(--space-16);
+        width: 100%;
+    }
+
+    .hero-ctas {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-ctas .btn {
+        width: 100%;
+    }
+
+    /* Services */
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-24);
+    }
+
+    /* Why Us */
+    .why-us-content {
+        grid-template-columns: 1fr;
+        gap: var(--space-40);
+    }
+
+    .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-20);
+    }
+
+    .trust-bar-items {
+        flex-direction: column;
+        gap: var(--space-24);
+    }
+
+    /* Testimonials */
+    .testimonials-carousel {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 0;
+        padding-bottom: var(--space-16);
+    }
+
+    .testimonial-card {
+        flex: 0 0 100%;
+        scroll-snap-align: start;
+    }
+
+    /* Contact */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: var(--space-40);
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-16);
+    }
+
+    /* Footer */
+    .footer-columns {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-32);
+    }
+
+    /* Mobile CTA Bar */
+    .mobile-cta-bar.active {
+        display: flex;
+    }
+
+    main {
+        padding-bottom: 80px;
+    }
+}
+
+/* ============================================
+   TABLET: iPad & small tablets (769px - 1024px)
+   ============================================ */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    :root {
+        --fs-display-l: 2.25rem;
+        --fs-heading-m: 1.5rem;
+        --fs-heading-s: 1.2rem;
+        --fs-body-l: 1.06rem;
+        --fs-body-m: 1rem;
+        --fs-body-s: 0.92rem;
+        --space-80: 4rem;
+    }
+
+    .container {
+        max-width: 900px;
+    }
+
+    /* Header */
+    .nav-desktop {
+        display: flex;
+        gap: var(--space-24);
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    .nav-mobile {
+        display: none !important;
+    }
+
+    .header-actions {
+        display: flex;
+        gap: var(--space-12);
+    }
+
+    .header-actions .btn {
+        padding: var(--space-10) var(--space-20);
+    }
+
+    /* Hero */
+    .hero-container {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-40);
+    }
+
+    .hero-ctas {
+        flex-direction: column;
+    }
+
+    .hero-ctas .btn {
+        align-self: flex-start;
+    }
+
+    /* Services */
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-32);
+    }
+
+    /* Why Us */
+    .why-us-content {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-40);
+        align-items: start;
+    }
+
+    .trust-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Testimonials */
+    .testimonials-carousel {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-32);
+    }
+
+    .carousel-btn {
+        display: none;
+    }
+
+    /* Contact */
+    .contact-content {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-40);
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+    .footer-columns {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-32);
+    }
+
+    /* Mobile CTA Bar */
+    .mobile-cta-bar {
+        display: none !important;
+    }
+
+    main {
+        padding-bottom: 0;
+    }
+}
+
+/* ============================================
+   DESKTOP: Large screens (1025px+)
+   ============================================ */
+
+@media (min-width: 1025px) {
+    /* Header */
+    .nav-desktop {
+        display: flex;
+        gap: var(--space-32);
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    .nav-mobile {
+        display: none !important;
+    }
+
+    .header-actions {
+        display: flex;
+        gap: var(--space-16);
+    }
+
+    .call-link {
+        display: flex;
+    }
+
+    /* Hero */
+    .hero-container {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-64);
+        align-items: center;
+    }
+
+    .hero-ctas {
+        flex-direction: row;
+    }
+
+    .hero-ctas .btn {
+        align-self: auto;
+    }
+
+    /* Services */
+    .services-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-32);
+    }
+
+    /* Why Us */
+    .why-us-content {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-64);
+        align-items: start;
+    }
+
+    .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-24);
+    }
+
+    /* Testimonials */
+    .testimonials-carousel {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-32);
+    }
+
+    /* Contact */
+    .contact-content {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-64);
+    }
+
+    .form-row {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-24);
+    }
+
+    /* Footer */
+    .footer-columns {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-48);
+    }
+
+    /* Mobile CTA Bar */
+    .mobile-cta-bar {
+        display: none !important;
+    }
+
+    main {
+        padding-bottom: 0;
+    }
+}
+
+/* ============================================
+   SCROLL BEHAVIOR & ANIMATIONS
+   ============================================ */
+
+/* Fade-in animation for sections */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* ============================================
+   ACCESSIBILITY & FOCUS STATES
+   ============================================ */
+
+*:focus-visible {
+    outline: 2px solid var(--primary-500);
+    outline-offset: 2px;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--primary-500);
+    outline-offset: 0px;
+}
+
+button:focus-visible {
+    outline: 2px solid var(--primary-500);
+    outline-offset: 2px;
+}
+
+a:focus-visible {
+    outline: 2px solid var(--primary-500);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+    .header,
+    .mobile-cta-bar,
+    .footer,
+    .carousel-controls,
+    .filter-chip {
+        display: none;
+    }
+
+    main {
+        padding: 0;
+    }
+
+    section {
+        page-break-inside: avoid;
+    }
+}
+
+/* ============================================
+   HIGH DPI / RETINA DISPLAYS
+   ============================================ */
+
+@media (-webkit-min-device-pixel-ratio: 2),
+       (min-resolution: 192dpi) {
+    .logo-icon,
+    .service-icon,
+    .trust-icon {
+        /* Icons render crisper on high DPI */
+    }
+}
+
+/* ============================================
+   PREFER REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ============================================
+   DARK MODE (Future Support)
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+    /* Light mode is default, dark mode can be added here */
+}
